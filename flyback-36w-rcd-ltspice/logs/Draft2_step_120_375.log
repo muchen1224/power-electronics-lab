@@ -1,0 +1,53 @@
+LTspice 26.2.1 for Windows
+Circuit: D:\文档\LTspice\Draft2.net
+Start Time: Sat Dec 26 21:03:31 2026
+Options:reltol=1e-3 abstol=1e-8 vntol=1e-3 gmin=1e-10
+
+.step vin=120
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+gmin = 1e-10
+abstol = 1e-08
+volttol = 0.001
+Per .tran options, skipping operating point for transient analysis.
+
+.step vin=375
+
+Files loaded:
+D:\文档\LTspice\Draft2.net
+
+
+Measurement: vds_max
+  step	MAX(V(sw))	FROM	TO
+     1	311.961456299	0	0.0004
+     2	569.439941406	0	0.0004
+
+Measurement: vclamp_avg
+  step	AVG(V(clamp)-V(vin))	FROM	TO
+     1	156.167487103	0	0.0004
+     2	152.335399399	0	0.0004
+
+Measurement: p_rclamp_avg
+  step	AVG(V(clamp)-V(vin))*I(Rclamp)	FROM	TO
+     1	1.12043234575	0	0.0004
+     2	1.07293096049	0	0.0004
+
+Measurement: vout_avg
+  step	AVG(V(out))	FROM	TO
+     1	11.9192054439	0	0.0004
+     2	11.9206396481	0	0.0004
+
+Measurement: vout_ripple
+  step	PP(V(out))	FROM	TO
+     1	0.0104541778564	0	0.0004
+     2	0.00248527526855	0	0.0004
+
+Measurement: ilp_max
+  step	MAX(I(Lp))	FROM	TO
+     1	1.501942873	0	0.0004
+     2	1.66122865677	0	0.0004
+
+Total elapsed time: 40.487 seconds.
